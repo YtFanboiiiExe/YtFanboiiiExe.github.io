@@ -1,54 +1,184 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Reposi3</title>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" integrity="sha384-9aIt2nRpC12Uk9gS9baDl411NQApFmC26EwAOH8WgZl5MYYxFfc+NcPb1dKGj7Sk" crossorigin="anonymous">
-  <link rel="stylesheet" href="depictions/style.css">
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.3/jquery.min.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#13233f">
+<meta name="description" content="Community Sileo repository — discover tweaks and submit your own.">
+<title>Community Repo — YtFanboiii.exe</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:linear-gradient(180deg,#13233f,#000);color:#fff;line-height:1.6;min-height:100vh}
+a{text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px;background:rgba(255,255,255,.05);backdrop-filter:blur(10px);position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.06)}
+header strong{font-size:17px}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:#fff;font-size:14px;opacity:.9}
+nav a:hover{color:#8ec5ff}
+.hero{max-width:900px;margin:60px auto 35px;text-align:center;padding:20px}
+.eyebrow{display:inline-block;color:#9fcaff;font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+h1{font-size:clamp(38px,7vw,52px);line-height:1.12;margin-bottom:10px}
+p{color:#cfcfcf}
+.hero p{font-size:17px;max-width:680px;margin:0 auto}
+.buttons{display:flex;flex-direction:column;gap:16px;max-width:420px;margin:35px auto}
+.btn{display:block;padding:16px;border-radius:16px;color:#fff;font-weight:bold;transition:.2s;text-align:center;border:0}
+.btn:hover{transform:translateY(-3px);filter:brightness(1.08)}
+.discord{background:#5865F2}.alt{background:#0A84FF}.sileo{background:linear-gradient(135deg,#ff6b81,#ff3d68)}
+.repo-address{font-size:13px;color:#aebbd0;overflow-wrap:anywhere}
+main{max-width:1100px;margin:0 auto;padding:0 20px}
+section.content{margin:50px auto}
+.section-title{text-align:center;margin-bottom:24px}
+.section-title h2{font-size:30px;margin-bottom:5px}
+.section-title p{max-width:720px;margin:auto}
+#rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:rgba(255,255,255,.08);padding:22px;border-radius:20px;border:1px solid rgba(255,255,255,.07)}
+.card h3{font-size:20px;margin-bottom:12px}
+.card ul{padding-left:21px;color:#cfcfcf}
+.card li{padding:4px 0}
+.allowed{border-top:3px solid #42d6a4}
+.blocked{border-top:3px solid #ff7185}
+.notice{background:rgba(255,255,255,.07);padding:16px 18px;border-radius:16px;margin-top:18px;color:#cfcfcf}
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.08);padding:19px;border-radius:18px;border:1px solid rgba(255,255,255,.06)}
+.number{flex:0 0 38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#0A84FF;font-weight:bold}
+.step h3{margin:0 0 4px;font-size:18px}
+.step p{margin:0}
+code{font-family:monospace;color:#a9d4ff;overflow-wrap:anywhere}
+.template-wrap{position:relative;background:rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px;margin-top:16px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;color:#e7ecf5;font:13px/1.7 monospace;padding-bottom:50px}
+.copy{position:absolute;bottom:14px;right:14px;border:0;border-radius:10px;background:#0A84FF;color:white;padding:10px 14px;font-weight:bold;cursor:pointer}
+.copy:hover{filter:brightness(1.12)}
+.faq{display:grid;gap:12px}
+details{background:rgba(255,255,255,.08);padding:16px 19px;border-radius:16px}
+summary{cursor:pointer;font-weight:bold}
+details p{margin-top:10px}
+footer{text-align:center;padding:30px;color:#aaa;margin-top:45px;border-top:1px solid rgba(255,255,255,.08)}
+@media(max-width:650px){header{align-items:flex-start;gap:12px;flex-direction:column}nav{gap:13px}.hero{margin:38px auto 20px}.section-title h2{font-size:26px}.step{padding:16px}}
+</style>
 </head>
 <body>
+<header>
+  <div><strong>YtFanboiii.exe</strong> <span style="color:#9fcaff">/ Community Repo</span></div>
+  <nav aria-label="Main navigation">
+    <a href="#about">Home</a><a href="#rules">Submission Rules</a><a href="#submit">Submit</a><a href="#faq">FAQ</a>
+  </nav>
+</header>
 
-<div class="container">
-	<h1><img src="CydiaIcon.png"> Reposi3</h1>
-</div>
+<section class="hero" id="about">
+  <div class="eyebrow">Community-maintained Sileo source</div>
+  <h1>Community Repo</h1>
+  <p>A place to share useful, creative, and well-maintained iOS tweaks with the community. Add the repository to Sileo or learn how to submit your own package.</p>
+  <div class="buttons">
+    <a class="btn sileo" href="sileo://source/https://ytfanboiiiexe.github.io/community">＋ Add Repo to Sileo</a>
+    <a class="btn alt" href="https://discord.gg/h78Fd6s4vf" target="_blank" rel="noopener">Join discord server</a>
+    <a class="btn discord" href="#submit">How to Submit</a>
+  </div>
+  <div class="repo-address">Repository URL: https://ytfanboiiiexe.github.io/community</div>
+</section>
 
-<div class="container">
-	<div class="card">
-		<div class="card-body">
-			<p><span class="text-primary"><b>Reposi3</span></b> is a Cydia repository template.</p>
-			<a class="btn btn-sm btn-primary" href="cydia://url/https://cydia.saurik.com/api/share#?source=https://supermamon.github.io/Reposi3/">Add to Cydia</a>
-		</div>
-	</div>
-</div>
-<p></p>
-<div class="container">
-  <h3 id="wells" class="page-header">Featured Packages</h3>
-</div>
+<main>
+  <section class="content" id="rules">
+    <div class="section-title">
+      <h2>Submission Rules</h2>
+      <p>Please check these guidelines before submitting a package. Submissions are reviewed for safety, quality, compatibility, and redistribution rights.</p>
+    </div>
+    <article class="card allowed">
+      <h3>✓ Allowed submissions</h3>
+      <ul>
+        <li>Original tweaks and utilities that you created.</li>
+        <li>Open-source projects you are authorized to package and redistribute under their license.</li>
+        <li>Themes, icons, UI customizations, and personalization add-ons.</li>
+        <li>Quality-of-life, accessibility, and productivity improvements.</li>
+        <li>Bug fixes, compatibility updates, and maintained ports with permission.</li>
+        <li>Free packages with clear descriptions, versioning, and support information.</li>
+      </ul>
+    </article>
+    <article class="card blocked">
+      <h3>✕ Not allowed submissions</h3>
+      <ul>
+        <li>Pirated, cracked, or unauthorized copies of paid packages.</li>
+        <li>Malware, spyware, credential theft, hidden tracking, or data exfiltration.</li>
+        <li>Packages that intentionally damage devices or conceal harmful behavior.</li>
+        <li>Content that infringes copyright, trademarks, or another developer's rights.</li>
+        <li>Reuploads or ports without the required permission or license compliance.</li>
+        <li>Misleading packages, impersonation, or undisclosed functionality.</li>
+        <li>Broken or unsupported packages submitted without disclosing their status.</li>
+      </ul>
+    </article>
+    <div class="notice"><strong>Review notice:</strong> Meeting these rules does not guarantee acceptance. Maintainers may request changes, reject, or remove packages that are unsafe, incompatible, improperly licensed, or no longer maintained. Never submit private keys, signing credentials, or confidential information.</div>
+  </section>
 
-<div class="container">
-	<div class="card">
-		<div class="card-header">
-			Old Package
-		</div>
-		<div class="card-body">
-		  <p class="card-text">This is a sample package with minimal information.
-			It also simulates an old package that's incompatible only with iOS lower than 7.0.</p>
-			<a class="btn btn-xs btn-primary" href="depictions/?p=com.supermamon.oldpackage">More info</a>
-		</div>
-	</div>
-	<div class="card">
-		<div class="card-header">
-			New Package
-		</div>
-		<div class="card-body">
-		  <p class="card-text">This is a sample package with lots of information.</p>
-		  <a class="btn btn-xs btn-primary" href="depictions/?p=com.supermamon.newpackage">More info</a>
-		</div>
-	</div>
+  <section class="content" id="submit">
+    <div class="section-title">
+      <h2>How to Submit</h2>
+      <p>All submissions should be made through the community Discord server so maintainers can review your package and ask questions.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="number">1</div><div><h3>Prepare your tweak</h3><p>Build your package as a <code>.deb</code> file. Test installation, removal, and functionality on the iOS versions and jailbreak environments you claim to support.</p></div></div>
+      <div class="step"><div class="number">2</div><div><h3>Check the rules</h3><p>Make sure the tweak follows the allowed-submission rules. Confirm that you own the work or have permission to redistribute it, and include its license when applicable.</p></div></div>
+      <div class="step"><div class="number">3</div><div><h3>Join the Discord server</h3><p>Join the community Discord server and read its rules. Find the <code>#tweak-submissions</code> channel, or use the channel designated by the server moderators.</p></div></div>
+      <div class="step"><div class="number">4</div><div><h3>Send your submission</h3><p>Copy the template below, fill it out, and post it in the submission channel. Attach your <code>.deb</code> file and source code or provide a trusted download link. Include screenshots when possible.</p></div></div>
+      <div class="step"><div class="number">5</div><div><h3>Wait for review</h3><p>A maintainer will review your submission. They may ask questions or request changes. Please avoid repeatedly pinging staff; reply in your submission thread instead.</p></div></div>
+      <div class="step"><div class="number">6</div><div><h3>Get published</h3><p>If approved, maintainers will add your package to the repository and let you know when it is available in Sileo. Report any issues you discover after publication.</p></div></div>
+    </div>
 
-</div>
+    <div class="section-title" style="margin-top:35px">
+      <h2>Discord Submission Template</h2>
+      <p>Copy this template and fill in the details for your tweak.</p>
+    </div>
+    <div class="template-wrap">
+      <pre id="submission-template">**Tweak submission**
 
+**Package name:**
+**Package identifier (Bundle ID):**
+**Version:**
+**Developer / Discord username:**
+**Description:**
+
+**Supported iOS versions:**
+**Supported jailbreaks:**
+**Package type:** Rootless / Rootful / Both
+**Architecture:**
+**Dependencies:**
+
+**.deb file attachment or download link:**
+**Source code link (if available):**
+**License / redistribution permission:**
+**Screenshots or demo:**
+
+**What does the tweak change?**
+**How have you tested it?**
+**Known issues / limitations:**</pre>
+      <button class="copy" type="button" onclick="copyTemplate()">Copy Template</button>
+    </div>
+  </section>
+
+  <section class="content" id="faq">
+    <div class="section-title"><h2>Frequently Asked Questions</h2></div>
+    <div class="faq">
+      <details><summary>Does submitting guarantee acceptance?</summary><p>No. Every package is reviewed by me. A submission may be rejected or returned for changes.</p></details>
+      <details><summary>What if my tweak is open source?</summary><p>Include the source-code URL and exact license. Open source does not automatically mean every form of repackaging or redistribution is permitted.</p></details>
+      <details><summary>Which iOS versions and jailbreaks should I support?</summary><p>Clearly list the versions, jailbreaks, architectures, and package type you have actually tested. Do not claim compatibility you have not verified.</p></details>
+      <details><summary>Where can I get help?</summary><p>Ask in the appropriate support channel on the community Discord. Include your iOS version, jailbreak, package version, and relevant error details.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 YtFanboiii.exe · Community Repo<br><span style="font-size:12px">Install packages at your own discretion. Back up your device before installing tweaks.</span></footer>
+
+<script>
+function copyTemplate(){
+  const text=document.getElementById('submission-template').innerText;
+  const button=document.querySelector('.copy');
+  navigator.clipboard.writeText(text).then(()=>{
+    button.textContent='Copied!';
+    setTimeout(()=>button.textContent='Copy Template',1600);
+  }).catch(()=>{
+    button.textContent='Copy unavailable';
+    setTimeout(()=>button.textContent='Copy Template',1600);
+  });
+}
+</script>
 </body>
 </html>
